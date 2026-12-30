@@ -76,6 +76,7 @@ libnlinclude_netlink_HEADERS = \
 	include/netlink/netlink.h \
 	include/netlink/object-api.h \
 	include/netlink/object.h \
+	include/netlink/rdma.h \
 	include/netlink/socket.h \
 	include/netlink/types.h \
 	include/netlink/utils.h \
@@ -450,6 +451,7 @@ lib_libnl_3_la_SOURCES = \
 	lib/nl-core.h \
 	lib/nl.c \
 	lib/object.c \
+	lib/rdma.c \
 	lib/socket.c \
 	lib/utils.c \
 	lib/version.c \
@@ -816,6 +818,7 @@ cli_programs = \
 	src/nl-qdisc-add \
 	src/nl-qdisc-delete \
 	src/nl-qdisc-list \
+	src/nl-rdma-link-restore \
 	src/nl-route-add \
 	src/nl-route-delete \
 	src/nl-route-get \
@@ -1270,3 +1273,5 @@ check-progs: check-build
 .PHONY: check-progs check-build
 
 ###############################################################################
+
+src_nl_rdma_link_restore_LDADD = lib/libnl-3.la

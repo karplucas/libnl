@@ -390,3 +390,8 @@ libnl_3_12 {
 global:
 	nl_cache_resync_v2;
 } libnl_3_11;
+
+libnl_3_13 {
+global:
+	rdma_nl_link_restore;
+} libnl_3_12;
